@@ -1,0 +1,23 @@
+{
+  "val_accuracy": 0.9942845802738639,
+  "val_precision": 0.9932708688245315,
+  "val_recall": 0.9944567627494457,
+  "val_f1": 0.9938634620301713,
+  "val_pr_auc": 0.9997996387797544,
+  "val_fpr": 0.005865320365283243,
+  "val_fnr": 0.005543237250554324,
+  "threshold": 0.4896088404565258,
+  "stacking_training_s": 6.971372500003781,
+  "dataset": "NSL-KDD",
+  "algorithm": "Threshold-GWO",
+  "seed": 17,
+  "features": [
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "dst_host_count",
+    "dst_host_serror_rate",
+    "dst_host_rerror_rate"
+  ],
+  "search_record_sha256": "c955df48ef273a9671ad54479e99a5192b6f883e05922d91c01f27d11cef10ed"
+}

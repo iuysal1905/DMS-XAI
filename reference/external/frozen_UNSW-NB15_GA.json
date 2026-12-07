@@ -1,0 +1,30 @@
+{
+  "dataset": "UNSW-NB15",
+  "method": "GA",
+  "features": [
+    "sbytes",
+    "dbytes",
+    "sttl",
+    "sjit",
+    "smean",
+    "ct_srv_dst"
+  ],
+  "n_features": 6,
+  "reduction_pct": 85.71428571428572,
+  "model_seed": 42,
+  "optimizer_seed": 42,
+  "threshold": 0.30060657048135037,
+  "training_s": 10.055233500002942,
+  "val_accuracy": 0.9506401665288431,
+  "val_precision": 0.9556644162687304,
+  "val_recall": 0.9726004440906615,
+  "val_f1": 0.9640580552729386,
+  "val_pr_auc": 0.9958651253969034,
+  "val_fpr": 0.09616071428571428,
+  "val_fnr": 0.02739955590933847,
+  "val_tn": 10123,
+  "val_fp": 1077,
+  "val_fn": 654,
+  "val_tp": 23215,
+  "model_sha256": "d4c552d11a85bc0f38212c914450fee00452e1320b0224d19ab2716115dd929c"
+}

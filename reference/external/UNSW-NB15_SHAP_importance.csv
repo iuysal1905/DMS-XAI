@@ -1,0 +1,7 @@
+feature,mean_abs_shap
+sttl,2.5278397
+ct_dst_sport_ltm,1.102182
+sbytes,0.8955254
+ct_dst_src_ltm,0.61636955
+dbytes,0.5779976
+dur,0.5006168

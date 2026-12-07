@@ -1,0 +1,6 @@
+{
+  "fixed_mask_repeat_ok": true,
+  "current_seed42_repeat_ok": true,
+  "historical_reproduction_ok": false,
+  "full_experiment_started": false
+}

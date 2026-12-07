@@ -1,0 +1,13 @@
+{
+  "features": [
+    "dur",
+    "sbytes",
+    "dbytes",
+    "sttl",
+    "ct_dst_sport_ltm",
+    "ct_dst_src_ltm"
+  ],
+  "sha256": "e8d8dfb9ed59cc3f3f44257630a9ec44b63a1a243e211a05b3e3e57fe86dfb48",
+  "model_seed": 42,
+  "fit_data": "balanced optimization-training"
+}

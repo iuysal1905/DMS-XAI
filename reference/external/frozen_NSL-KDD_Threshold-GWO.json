@@ -1,0 +1,30 @@
+{
+  "dataset": "NSL-KDD",
+  "method": "Threshold-GWO",
+  "features": [
+    "service",
+    "flag",
+    "dst_bytes",
+    "same_srv_rate",
+    "dst_host_count",
+    "dst_host_same_src_port_rate"
+  ],
+  "n_features": 6,
+  "reduction_pct": 85.36585365853658,
+  "model_seed": 42,
+  "optimizer_seed": 42,
+  "threshold": 0.14136388500132893,
+  "training_s": 6.06841980000172,
+  "val_accuracy": 0.992577892438976,
+  "val_precision": 0.9898123779607777,
+  "val_recall": 0.9942862016032747,
+  "val_f1": 0.9920442459051265,
+  "val_pr_auc": 0.999699910430868,
+  "val_fpr": 0.00890934739030366,
+  "val_fnr": 0.005713798396725226,
+  "val_tn": 13349,
+  "val_fp": 120,
+  "val_fn": 67,
+  "val_tp": 11659,
+  "model_sha256": "9e780a208eb9f4664b285daffcccd5ec24c1fe0775fbfbeba6f9b9bd15a99bdf"
+}

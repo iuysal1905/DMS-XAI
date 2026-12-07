@@ -1,0 +1,24 @@
+{
+  "dataset": "NSL-KDD",
+  "candidate_id": "NSL-KDD_k08_01",
+  "n_features": 8,
+  "features": [
+    "flag",
+    "wrong_fragment",
+    "num_failed_logins",
+    "num_access_files",
+    "num_outbound_cmds",
+    "srv_serror_rate",
+    "same_srv_rate",
+    "dst_host_srv_serror_rate"
+  ],
+  "evaluation_order": "proxy_first",
+  "proxy_pr_auc": 0.9519080614986118,
+  "stacking_pr_auc": 0.9517580015770409,
+  "proxy_fitness": 0.9390480995055521,
+  "stacking_fitness": 0.938910044377707,
+  "proxy_eval_s": 0.16478880000067875,
+  "stacking_eval_s": 6.87922460000118,
+  "speedup_ratio": 41.745704805016146,
+  "absolute_pr_auc_error": 0.00015005992157091086
+}

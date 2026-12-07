@@ -1,0 +1,3 @@
+dataset,seed,features,fitness,proxy_val_pr_auc,valid_fit_calls,search_time_s,matches_v2_features,matches_v2_metrics,matches_v2_fit_count,matches_v2_history,matches_v2_feature_count_history,matches_historical_features,matches_historical_metrics
+NSL-KDD,42,duration|service|src_bytes|dst_host_same_srv_rate|dst_host_diff_srv_rate|dst_host_srv_serror_rate,0.9861444078283458,0.9999183648187214,899,117.44654460006859,True,True,True,True,True,False,False
+UNSW-NB15,42,dur|sbytes|dbytes|sttl|ct_dst_sport_ltm|ct_dst_src_ltm,0.9815389053097439,0.9946851455230135,954,256.7802744000219,True,True,True,True,True,False,False

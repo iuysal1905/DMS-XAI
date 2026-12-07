@@ -1,0 +1,20 @@
+{
+  "external_runs": 12,
+  "expected_runs": 12,
+  "search_rerun": false,
+  "threshold_source": "validation only",
+  "shap": {
+    "NSL-KDD": {
+      "ok": true,
+      "version": "0.50.0",
+      "n": 5000,
+      "output": "raw margin"
+    },
+    "UNSW-NB15": {
+      "ok": true,
+      "version": "0.50.0",
+      "n": 5000,
+      "output": "raw margin"
+    }
+  }
+}

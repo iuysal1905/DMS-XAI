@@ -1,0 +1,19 @@
+{
+  "source_path": "UNSW_NB15_training-set.csv",
+  "source_sha256": "734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559",
+  "shape": [
+    82332,
+    42
+  ],
+  "class_counts": {
+    "0": 37000,
+    "1": 45332
+  },
+  "unknown_categories": {
+    "proto": 0,
+    "service": 0,
+    "state": 5
+  },
+  "encoded_test_sha256": "1864dc17cff0d16a71249e4165a26dbfa933cf9347251cb7f5be192208ea7675",
+  "test_labels_sha256": "fe630736074bc3cf85d2c8437e443721e14205d3ea9a9d8426ecfebd09f74913"
+}

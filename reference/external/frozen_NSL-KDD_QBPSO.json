@@ -1,0 +1,30 @@
+{
+  "dataset": "NSL-KDD",
+  "method": "QBPSO",
+  "features": [
+    "duration",
+    "service",
+    "src_bytes",
+    "dst_host_same_srv_rate",
+    "dst_host_diff_srv_rate",
+    "dst_host_srv_serror_rate"
+  ],
+  "n_features": 6,
+  "reduction_pct": 85.36585365853658,
+  "model_seed": 42,
+  "optimizer_seed": 42,
+  "threshold": 0.14042045267314723,
+  "training_s": 12.115340500000457,
+  "val_accuracy": 0.998571145068466,
+  "val_precision": 0.9981251065280382,
+  "val_recall": 0.9988060719768037,
+  "val_f1": 0.99846547314578,
+  "val_pr_auc": 0.9999798572594429,
+  "val_fpr": 0.0016333803548890043,
+  "val_fnr": 0.0011939280231963159,
+  "val_tn": 13447,
+  "val_fp": 22,
+  "val_fn": 14,
+  "val_tp": 11712,
+  "model_sha256": "45b24989122ea0de7f21ac8d99b351303e42aba56f213c87bc26bb7922bb55d0"
+}

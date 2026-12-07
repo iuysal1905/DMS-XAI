@@ -1,0 +1,19 @@
+{
+  "source_path": "DMS_XAI_external_v6_local\\KDDTest+.txt",
+  "source_sha256": "fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84",
+  "shape": [
+    22544,
+    41
+  ],
+  "class_counts": {
+    "0": 9711,
+    "1": 12833
+  },
+  "unknown_categories": {
+    "protocol_type": 0,
+    "service": 0,
+    "flag": 0
+  },
+  "encoded_test_sha256": "b51e3f24f41e59fa219a6779cca69b9d013dfaa4b8eb7ca15082d0988153eb3d",
+  "test_labels_sha256": "33bebeb86d7b10518435c7d6a7a8cef82b2a75476a89aa5182e02cd4a44213ac"
+}

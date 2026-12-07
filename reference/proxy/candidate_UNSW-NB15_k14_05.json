@@ -1,0 +1,30 @@
+{
+  "dataset": "UNSW-NB15",
+  "candidate_id": "UNSW-NB15_k14_05",
+  "n_features": 14,
+  "features": [
+    "spkts",
+    "rate",
+    "dttl",
+    "dload",
+    "sloss",
+    "sjit",
+    "swin",
+    "synack",
+    "trans_depth",
+    "response_body_len",
+    "ct_srv_src",
+    "ct_dst_src_ltm",
+    "ct_flw_http_mthd",
+    "ct_srv_dst"
+  ],
+  "evaluation_order": "proxy_first",
+  "proxy_pr_auc": 0.9877159315047637,
+  "stacking_pr_auc": 0.9894820316734567,
+  "proxy_fitness": 0.9486986569843826,
+  "stacking_fitness": 0.9503234691395802,
+  "proxy_eval_s": 0.3042542000039248,
+  "stacking_eval_s": 10.997694200006663,
+  "speedup_ratio": 36.146400607994224,
+  "absolute_pr_auc_error": 0.0017661001686930522
+}

@@ -1,0 +1,24 @@
+{
+  "val_accuracy": 0.9946814844215122,
+  "val_precision": 0.9934445768772348,
+  "val_recall": 0.9951390073341293,
+  "val_f1": 0.9942910702113156,
+  "val_pr_auc": 0.9996668801212379,
+  "val_fpr": 0.005716831242111515,
+  "val_fnr": 0.004860992665870715,
+  "threshold": 0.34950500681641794,
+  "stacking_training_s": 7.61256780000258,
+  "dataset": "NSL-KDD",
+  "algorithm": "BPSO",
+  "seed": 113,
+  "features": [
+    "flag",
+    "src_bytes",
+    "su_attempted",
+    "diff_srv_rate",
+    "dst_host_same_src_port_rate",
+    "dst_host_srv_diff_host_rate",
+    "dst_host_srv_serror_rate"
+  ],
+  "search_record_sha256": "d0ae8fe09fd3a1a2258d801498d8d749264fa9ebf1095c8315eeb29c893180e8"
+}

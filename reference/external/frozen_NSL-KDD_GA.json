@@ -1,0 +1,30 @@
+{
+  "dataset": "NSL-KDD",
+  "method": "GA",
+  "features": [
+    "duration",
+    "service",
+    "src_bytes",
+    "serror_rate",
+    "dst_host_diff_srv_rate",
+    "dst_host_srv_serror_rate"
+  ],
+  "n_features": 6,
+  "reduction_pct": 85.36585365853658,
+  "model_seed": 42,
+  "optimizer_seed": 42,
+  "threshold": 0.3175402843729864,
+  "training_s": 5.830215200003295,
+  "val_accuracy": 0.9984123834094066,
+  "val_precision": 0.9981244671781756,
+  "val_recall": 0.9984649496844619,
+  "val_f1": 0.9982946793997272,
+  "val_pr_auc": 0.9999765322135068,
+  "val_fpr": 0.0016333803548890043,
+  "val_fnr": 0.0015350503155381204,
+  "val_tn": 13447,
+  "val_fp": 22,
+  "val_fn": 18,
+  "val_tp": 11708,
+  "model_sha256": "38ae2eec32ac69d861f2ecfd8a4fbccdfb9cc04adf264c656ebf0d5e6fff31c2"
+}

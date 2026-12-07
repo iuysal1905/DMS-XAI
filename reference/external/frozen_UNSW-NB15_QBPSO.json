@@ -1,0 +1,30 @@
+{
+  "dataset": "UNSW-NB15",
+  "method": "QBPSO",
+  "features": [
+    "dur",
+    "sbytes",
+    "dbytes",
+    "sttl",
+    "ct_dst_sport_ltm",
+    "ct_dst_src_ltm"
+  ],
+  "n_features": 6,
+  "reduction_pct": 85.71428571428572,
+  "model_seed": 42,
+  "optimizer_seed": 42,
+  "threshold": 0.23563372051660297,
+  "training_s": 9.650940300001821,
+  "val_accuracy": 0.9486155864153526,
+  "val_precision": 0.9502918010039587,
+  "val_recall": 0.9755331182705601,
+  "val_f1": 0.9627470437443149,
+  "val_pr_auc": 0.9955882645736045,
+  "val_fpr": 0.10875,
+  "val_fnr": 0.02446688172943986,
+  "val_tn": 9982,
+  "val_fp": 1218,
+  "val_fn": 584,
+  "val_tp": 23285,
+  "model_sha256": "ddef57b91ebf6a033f5f9378782fc7036f39efca827defc45169c1956a5fe5ca"
+}

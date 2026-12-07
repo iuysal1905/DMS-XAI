@@ -1,0 +1,24 @@
+{
+  "val_accuracy": 0.9413442071345063,
+  "val_precision": 0.9341214871427435,
+  "val_recall": 0.9831580711382966,
+  "val_f1": 0.9580126962095079,
+  "val_pr_auc": 0.9936969244559782,
+  "val_fpr": 0.14776785714285715,
+  "val_fnr": 0.016841928861703465,
+  "threshold": 0.25601111063068205,
+  "stacking_training_s": 10.463962699999684,
+  "dataset": "UNSW-NB15",
+  "algorithm": "BPSO",
+  "seed": 29,
+  "features": [
+    "proto",
+    "state",
+    "sbytes",
+    "dttl",
+    "dload",
+    "trans_depth",
+    "ct_dst_ltm"
+  ],
+  "search_record_sha256": "8460b52e3f2941d17d0c51455f5e4748c44d4d7edc2c0c0f1dd8d176e294fbd6"
+}

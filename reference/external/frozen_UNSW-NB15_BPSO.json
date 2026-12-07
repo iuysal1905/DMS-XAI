@@ -1,0 +1,31 @@
+{
+  "dataset": "UNSW-NB15",
+  "method": "BPSO",
+  "features": [
+    "spkts",
+    "dttl",
+    "sloss",
+    "dtcpb",
+    "smean",
+    "ct_src_dport_ltm",
+    "ct_srv_dst"
+  ],
+  "n_features": 7,
+  "reduction_pct": 83.33333333333334,
+  "model_seed": 42,
+  "optimizer_seed": 42,
+  "threshold": 0.2244997645776406,
+  "training_s": 10.604047399996489,
+  "val_accuracy": 0.948330434286692,
+  "val_precision": 0.9465160532815093,
+  "val_recall": 0.9794293853952826,
+  "val_f1": 0.9626914841047604,
+  "val_pr_auc": 0.9951162817382136,
+  "val_fpr": 0.11794642857142858,
+  "val_fnr": 0.020570614604717416,
+  "val_tn": 9879,
+  "val_fp": 1321,
+  "val_fn": 491,
+  "val_tp": 23378,
+  "model_sha256": "bf6ceb66196d83f8b48dc2efda0a11c86b18e1051dea67ecfd3219b5c37481c2"
+}

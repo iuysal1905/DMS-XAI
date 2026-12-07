@@ -1,0 +1,30 @@
+{
+  "dataset": "NSL-KDD",
+  "method": "MI6",
+  "features": [
+    "src_bytes",
+    "service",
+    "dst_bytes",
+    "same_srv_rate",
+    "diff_srv_rate",
+    "flag"
+  ],
+  "n_features": 6,
+  "reduction_pct": 85.36585365853658,
+  "model_seed": 42,
+  "optimizer_seed": null,
+  "threshold": 0.2536064505360708,
+  "training_s": 11.813398999998753,
+  "val_accuracy": 0.9970629093074023,
+  "val_precision": 0.9982894286691755,
+  "val_recall": 0.9953948490533856,
+  "val_f1": 0.9968400375779315,
+  "val_pr_auc": 0.9999257975389356,
+  "val_fpr": 0.0014848912317172768,
+  "val_fnr": 0.004605150946614361,
+  "val_tn": 13449,
+  "val_fp": 20,
+  "val_fn": 54,
+  "val_tp": 11672,
+  "model_sha256": "8360ee082a50cad145c3e167b238eda9081615c7e2345085042c4ce5a1c530ba"
+}

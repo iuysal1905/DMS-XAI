@@ -1,0 +1,30 @@
+{
+  "dataset": "UNSW-NB15",
+  "method": "Threshold-GWO",
+  "features": [
+    "service",
+    "sttl",
+    "dloss",
+    "tcprtt",
+    "smean",
+    "ct_srv_dst"
+  ],
+  "n_features": 6,
+  "reduction_pct": 85.71428571428572,
+  "model_seed": 42,
+  "optimizer_seed": 42,
+  "threshold": 0.2499022255640915,
+  "training_s": 10.46083290000388,
+  "val_accuracy": 0.9494425275884685,
+  "val_precision": 0.9499837080482242,
+  "val_recall": 0.9771670367422179,
+  "val_f1": 0.9633836558517999,
+  "val_pr_auc": 0.9956577856859918,
+  "val_fpr": 0.10964285714285714,
+  "val_fnr": 0.02283296325778206,
+  "val_tn": 9972,
+  "val_fp": 1228,
+  "val_fn": 545,
+  "val_tp": 23324,
+  "model_sha256": "292340c5decee7fb58d85d510e9873b6b6f99f7f00bf9abcca23e6929b1bb25e"
+}

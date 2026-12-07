@@ -1,0 +1,33 @@
+{
+  "experiment": 462917,
+  "oml_records": 56267,
+  "sample_interval_mean_s": 0.06535507370099933,
+  "sample_interval_median_s": 0.06536102294921875,
+  "sample_interval_min_s": 0.06532979011535645,
+  "sample_interval_max_s": 0.06539201736450195,
+  "duration_min": 61.28780961434047,
+  "seq_gaps": 0,
+  "power_vi_max_abs_error_w": 0.0010079375000000557,
+  "total_predictions": 7075438,
+  "total_duration_s": 1800.0108053350002,
+  "markers": {
+    "before": {
+      "idle_w": 1.351918135363285,
+      "load_w": 2.375475444960742,
+      "rise_s": 0.08215880393981934,
+      "fall_s": 0.035386085510253906
+    },
+    "after": {
+      "idle_w": 1.3658564896686909,
+      "load_w": 2.3806299290295247,
+      "rise_s": 0.0649874210357666,
+      "fall_s": 0.029242277145385742
+    }
+  },
+  "clock_offset_assumed_s": 0,
+  "clock_sensitivity_s": 0.25,
+  "max_energy_sensitivity_range_pct": 0.12073679112760259,
+  "max_window_sample_gap_s": 0.06539201736450195,
+  "scope": "gross board-level power, pre-encoded single-record inference; marker transition includes clock and physical response delay; sensitivity not independently established clock bound",
+  "test_scope": "exploratory paired Wilcoxon across 10 rounds on one device, Holm over 20 tests, no independent device replication"
+}

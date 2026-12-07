@@ -1,0 +1,13 @@
+{
+  "features": [
+    "duration",
+    "service",
+    "src_bytes",
+    "dst_host_same_srv_rate",
+    "dst_host_diff_srv_rate",
+    "dst_host_srv_serror_rate"
+  ],
+  "sha256": "e38ca4e7cfd0f7aabf73e490efc398cbb26970e8e6fce0de1e6cbe5e7a72a0ed",
+  "model_seed": 42,
+  "fit_data": "balanced optimization-training"
+}

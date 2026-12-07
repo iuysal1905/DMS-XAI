@@ -1,0 +1,12 @@
+work/
+work_*/
+data/
+*.joblib
+*.pkl
+*.bin
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+DMS_XAI_EDGE_PAYLOAD/
+DMS_XAI_EDGE_PAYLOAD.zip

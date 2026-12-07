@@ -1,0 +1,7 @@
+feature,mean_abs_shap
+src_bytes,3.279582
+service,1.5978931
+dst_host_same_srv_rate,0.82027704
+dst_host_srv_serror_rate,0.68605477
+dst_host_diff_srv_rate,0.5117401
+duration,0.13253953

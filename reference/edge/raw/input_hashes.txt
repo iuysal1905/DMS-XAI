@@ -1,0 +1,17 @@
+analyze_power.py: OK
+edge.cpp: OK
+export_manifest.json: OK
+marker.py: OK
+NSL-KDD_All_Features/data.bin: OK
+NSL-KDD_All_Features/model.txt: OK
+NSL-KDD_MI6/data.bin: OK
+NSL-KDD_MI6/model.txt: OK
+NSL-KDD_QBPSO/data.bin: OK
+NSL-KDD_QBPSO/model.txt: OK
+run_edge.sh: OK
+UNSW-NB15_All_Features/data.bin: OK
+UNSW-NB15_All_Features/model.txt: OK
+UNSW-NB15_MI6/data.bin: OK
+UNSW-NB15_MI6/model.txt: OK
+UNSW-NB15_QBPSO/data.bin: OK
+UNSW-NB15_QBPSO/model.txt: OK
