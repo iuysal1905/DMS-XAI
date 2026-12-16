@@ -1,0 +1,7 @@
+Rank,Feature,Mean_abs_SHAP
+1,sttl,2.7784252
+2,sbytes,0.93251485
+3,smean,0.8934371
+4,ct_srv_dst,0.5804099
+5,dbytes,0.5181483
+6,dmean,0.4063983

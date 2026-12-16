@@ -1,0 +1,20 @@
+{
+  "NSL-KDD": {
+    "search_runs": 210,
+    "candidate_proposals": 210000,
+    "distinct_finalists": 203,
+    "archived_downstream_rows": 237,
+    "qbpso_pr_auc_mean": 0.9615170444455323,
+    "random_six_pr_auc_mean": 0.9052342007759465,
+    "random_six_pr_auc_sd": 0.036001276885200016
+  },
+  "UNSW-NB15": {
+    "search_runs": 210,
+    "candidate_proposals": 210000,
+    "distinct_finalists": 205,
+    "archived_downstream_rows": 239,
+    "qbpso_pr_auc_mean": 0.9834562869005442,
+    "random_six_pr_auc_mean": 0.9391097908361772,
+    "random_six_pr_auc_sd": 0.035279285225330206
+  }
+}

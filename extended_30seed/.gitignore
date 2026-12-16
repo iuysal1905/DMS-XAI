@@ -1,0 +1,10 @@
+/cache/
+/results/
+/results_smoke/
+/recomputed/
+/data/nsl_kdd/*.txt
+/data/unsw_nb15/*.csv
+__pycache__/
+.ipynb_checkpoints/
+catboost_info/
+.venv/

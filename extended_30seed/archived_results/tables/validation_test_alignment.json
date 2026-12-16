@@ -1,0 +1,32 @@
+{
+  "nsl_kdd": {
+    "distinct_subsets": 203,
+    "proxy_val_pr_auc_range": [
+      0.980213265623387,
+      0.9999478535306572
+    ],
+    "test_PR_AUC_range": [
+      0.8378170849540127,
+      0.9738987540556621
+    ],
+    "spearman_proxy_val_vs_test": 0.4538460655685969,
+    "p_proxy": 1.042959803282905e-11,
+    "spearman_stacking_val_vs_test": 0.40755011461737317,
+    "p_stacking": 1.5906526402642466e-09
+  },
+  "unsw_nb15": {
+    "distinct_subsets": 205,
+    "proxy_val_pr_auc_range": [
+      0.9805128882619548,
+      0.9952520116469088
+    ],
+    "test_PR_AUC_range": [
+      0.900771725608184,
+      0.9910967199572651
+    ],
+    "spearman_proxy_val_vs_test": 0.6356437436447465,
+    "p_proxy": 1.3356405360514698e-24,
+    "spearman_stacking_val_vs_test": 0.6148625872323829,
+    "p_stacking": 1.0500636040136105e-22
+  }
+}

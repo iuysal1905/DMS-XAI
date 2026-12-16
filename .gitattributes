@@ -2,3 +2,6 @@
 *.sh text eol=lf
 *.cpp text eol=lf
 reference/** -text
+
+extended_30seed/archived_results/** -text
+extended_30seed/manuscript_results/** -text

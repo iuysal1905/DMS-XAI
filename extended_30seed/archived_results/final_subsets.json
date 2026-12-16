@@ -1,0 +1,54 @@
+{
+  "nsl_kdd": {
+    "rule": "consensus",
+    "detail": "top-6 features by selection frequency (k = modal subset size)",
+    "features": [
+      "service",
+      "src_bytes",
+      "hot",
+      "dst_host_same_srv_rate",
+      "dst_host_diff_srv_rate",
+      "dst_host_serror_rate"
+    ],
+    "n_features": 6,
+    "returned_by_runs": 0,
+    "subset_size_distribution": {
+      "6": 30
+    },
+    "seed42_features": [
+      "duration",
+      "service",
+      "src_bytes",
+      "dst_host_same_srv_rate",
+      "dst_host_diff_srv_rate",
+      "dst_host_srv_serror_rate"
+    ],
+    "n_runs": 30
+  },
+  "unsw_nb15": {
+    "rule": "consensus",
+    "detail": "top-6 features by selection frequency (k = modal subset size)",
+    "features": [
+      "sbytes",
+      "dbytes",
+      "sttl",
+      "smean",
+      "dmean",
+      "ct_srv_dst"
+    ],
+    "n_features": 6,
+    "returned_by_runs": 0,
+    "subset_size_distribution": {
+      "6": 30
+    },
+    "seed42_features": [
+      "dur",
+      "sbytes",
+      "dbytes",
+      "sttl",
+      "ct_dst_sport_ltm",
+      "ct_dst_src_ltm"
+    ],
+    "n_runs": 30
+  }
+}

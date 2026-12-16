@@ -1,0 +1,7 @@
+Rank,Feature,Mean_abs_SHAP
+1,src_bytes,2.9624212
+2,service,1.8457199
+3,dst_host_same_srv_rate,1.0237683
+4,dst_host_serror_rate,0.6650174
+5,dst_host_diff_srv_rate,0.55040634
+6,hot,0.26003414

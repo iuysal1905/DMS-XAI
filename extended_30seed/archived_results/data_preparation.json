@@ -1,0 +1,134 @@
+{
+  "nsl_kdd": {
+    "dataset": "nsl_kdd",
+    "dev_file": "KDDTrain+.txt",
+    "test_file": "KDDTest+.txt",
+    "dev_rows": 125973,
+    "test_rows": 22544,
+    "dev_sha256": "1b86d2f957b33082081bba410fe129b475efebcc13c9014c3f447c8271aadf95",
+    "test_sha256": "fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84",
+    "test_attack_types_unseen_in_train": [
+      "apache2",
+      "httptunnel",
+      "mailbomb",
+      "mscan",
+      "named",
+      "processtable",
+      "ps",
+      "saint",
+      "sendmail",
+      "snmpgetattack",
+      "snmpguess",
+      "sqlattack",
+      "udpstorm",
+      "worm",
+      "xlock",
+      "xsnoop",
+      "xterm"
+    ],
+    "seed": 42,
+    "validation_size": 0.2,
+    "optimization_train_rows_before_balancing": 100778,
+    "class_counts_before_balancing": {
+      "0": 53874,
+      "1": 46904
+    },
+    "rows_after_smotenc": 107748,
+    "rows_after_tomek": 107713,
+    "class_counts_after_balancing": {
+      "0": 53874,
+      "1": 53839
+    },
+    "validation_rows": 25195,
+    "unknown_categories": {
+      "validation": {
+        "protocol_type": 0,
+        "service": 1,
+        "flag": 0
+      },
+      "test": {
+        "protocol_type": 0,
+        "service": 0,
+        "flag": 0
+      }
+    },
+    "categories_learned": {
+      "protocol_type": 3,
+      "service": 69,
+      "flag": 11
+    },
+    "preparation_time_s": 56.75295539999934,
+    "package_versions": {
+      "python": "3.13.9",
+      "numpy": "2.3.5",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.7.2",
+      "imbalanced-learn": "0.14.0",
+      "lightgbm": "4.6.0",
+      "xgboost": "3.2.0",
+      "catboost": "1.2.10",
+      "shap": "0.50.0",
+      "matplotlib": "3.10.6",
+      "joblib": "1.5.2",
+      "psutil": "7.0.0"
+    }
+  },
+  "unsw_nb15": {
+    "dataset": "unsw_nb15",
+    "dev_file": "UNSW_NB15_testing-set.csv",
+    "test_file": "UNSW_NB15_training-set.csv",
+    "dev_rows": 175341,
+    "test_rows": 82332,
+    "file_names_swapped": true,
+    "dev_sha256": "bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa",
+    "test_sha256": "734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559",
+    "seed": 42,
+    "validation_size": 0.2,
+    "optimization_train_rows_before_balancing": 140272,
+    "class_counts_before_balancing": {
+      "0": 44800,
+      "1": 95472
+    },
+    "rows_after_smotenc": 190944,
+    "rows_after_tomek": 186613,
+    "class_counts_after_balancing": {
+      "0": 95472,
+      "1": 91141
+    },
+    "validation_rows": 35069,
+    "unknown_categories": {
+      "validation": {
+        "proto": 0,
+        "service": 0,
+        "state": 2
+      },
+      "test": {
+        "proto": 0,
+        "service": 0,
+        "state": 5
+      }
+    },
+    "categories_learned": {
+      "proto": 133,
+      "service": 13,
+      "state": 7
+    },
+    "preparation_time_s": 89.17688279999857,
+    "package_versions": {
+      "python": "3.13.9",
+      "numpy": "2.3.5",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.7.2",
+      "imbalanced-learn": "0.14.0",
+      "lightgbm": "4.6.0",
+      "xgboost": "3.2.0",
+      "catboost": "1.2.10",
+      "shap": "0.50.0",
+      "matplotlib": "3.10.6",
+      "joblib": "1.5.2",
+      "psutil": "7.0.0"
+    }
+  }
+}

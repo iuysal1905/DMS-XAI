@@ -1,6 +1,6 @@
 work/
 work_*/
-data/
+/data/
 *.joblib
 *.pkl
 *.bin
@@ -10,3 +10,11 @@ __pycache__/
 .env
 DMS_XAI_EDGE_PAYLOAD/
 DMS_XAI_EDGE_PAYLOAD.zip
+
+# Extended experiment generated files
+/extended_30seed/cache/
+/extended_30seed/results/
+/extended_30seed/results_smoke/
+/extended_30seed/recomputed/
+/extended_30seed/catboost_info/
+*.pyc
